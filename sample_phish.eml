@@ -1,0 +1,16 @@
+From: "IT Support" <it-support@examp1e.com>
+To: user@company.com
+Subject: Action Required: Verify your account
+Date: Sun, 04 Jan 2026 10:00:00 +0000
+Message-ID: <1234@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Authentication-Results: mx.company.com; spf=fail smtp.mailfrom=examp1e.com; dkim=fail header.d=examp1e.com; dmarc=fail action=quarantine header.from=examp1e.com;
+
+Hello,
+
+Your account will be suspended. Please verify immediately:
+https://secure-login.examp1e.com/verify
+
+Thanks,
+IT Support
