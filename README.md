@@ -12,7 +12,7 @@ pip install -r requirements.txt
 
 ## Run
 ```bash
-python -m phish_analyzer.cli samples/sample_phish.eml -o outputs/report.md
+python -m phish_analyzer.cli sample_phish.eml --output sample_phish_report.md
 ```
 
 ## Output
